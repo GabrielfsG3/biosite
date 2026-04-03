@@ -209,19 +209,20 @@ button:hover {
 }
 
 .card-transporte-sustentavel {
-    background-image: url('../images/TransporteSustentavel.png');
+    background-image: url('../images/TransporteSustentavel.jpg');
     background-size: cover;
     background-position: center;
+    
 }
 
 .card-preservar-florestas {
-    background-image: url('../images/PreservarFlorestas.png');
+    background-image: url('../images/PreservarFlorestas.jpg');
     background-size: cover;
     background-position: center;
 }
 
 .card-reduzir-desperdicio {
-    background-image: url('../images/ReduzirDesperdicio.png');
+    background-image: url('../images/ReduzirDesperdicio.webp');
     background-size: cover;
     background-position: center;
 }
