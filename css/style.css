@@ -4,20 +4,15 @@
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
     text-decoration: none;
-
+    color: white;
 }
 
 body {
     background: #0d1117;
-    color: white;
-}
-
-a {
-    color: white;
-    transition: 0.2s ease-in-out;
 }
 
 a:hover {
+    transition: 0.2s ease-in-out;
     transform: scale(1.1);
     color: #ff5a1f;
 }
@@ -26,7 +21,9 @@ a:hover {
 .hero {
     height: 90vh;
     background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
-        url('https://images.unsplash.com/photo-1612831455540-7c7b4a1c4d92') center/cover;
+        url('../images/banner.png');
+    background-position: center;
+    background-size: cover;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -124,7 +121,6 @@ button:hover {
     gap: 20px;
 }
 
-
 .card {
     height: 250px;
     border-radius: 15px;
@@ -152,4 +148,80 @@ button:hover {
 .quiz {
     padding: 40px;
     text-align: center;
+}
+
+/* PRINCIPAIS CAUSAS */
+.card-co2 {
+    background-image: url('../images/Car-Co2.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-industrias {
+    background-image: url('../images/Industrias.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-desmatamento {
+    background-image: url('../images/Desmatamento.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-queimadas {
+    background-image: url('../images/Queimadas.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* CONSEQUÊNCIAS */
+.card-derretimento {
+    background-image: url('../images/Derretimento.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-nivel-mar {
+    background-image: url('../images/NivelMar.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-eventos-climaticos {
+    background-image: url('../images/EventosClimaticos.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-biodiversidade {
+    background-image: url('../images/Biodiversidade.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* O QUE PODEMOS FAZER */
+.card-energia-renovavel {
+
+    background-image: url('../images/EnergiaRenovavel.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-transporte-sustentavel {
+    background-image: url('../images/TransporteSustentavel.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-preservar-florestas {
+    background-image: url('../images/PreservarFlorestas.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-reduzir-desperdicio {
+    background-image: url('../images/ReduzirDesperdicio.png');
+    background-size: cover;
+    background-position: center;
 }
