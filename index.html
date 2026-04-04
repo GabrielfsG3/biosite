@@ -142,8 +142,20 @@
 
     <!-- QUIZ-->
     <section class="section" id="quiz">
-        <h2>Teste seus Conhecimentos</h2>
-    </section>
+    <h2>Teste seus Conhecimentos</h2>
+    
+    <div class="quiz-wrapper">
+        <h3 id="question">Clique em iniciar para começar!</h3>
+        <div id="answers"></div>
+        
+        <div class="quiz-controls">
+            <button class="btn-blue" onclick="nextQuestion()">Próxima</button>
+            <button class="btn-orange" onclick="restartQuiz()">Reiniciar</button>
+        </div>
+    </div>
+</section>
+
+<script src="js/script.js"></script>
 
 </body>
 
