@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: white;
+}
+
+body {
+    background: #0d1117;
+}
+
+a:hover {
+    transition: 0.2s ease-in-out;
+    transform: scale(1.1);
+    color: #ff5a1f;
+}
+
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
+        url('../images/banner.png');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.overlay h1 {
+    font-size: 3rem;
+}
+
+.overlay p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.btn-orange {
+    background: #ff5a1f;
+    color: white;
+}
+
+.btn-blue {
+    background: #1e3a8a;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+
+.info {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.info-card {
+    width: 80%;
+    height: 200px;
+    border-radius: 15px;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
+        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.section h2,
+.section h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.section h2::before,
+.section h2::after,
+.section h1::before,
+.section h1::after {
+    content: "";
+    height: 2px;
+    width: 150px;
+    background: linear-gradient(to right, transparent, white);
+}
+
+.section h2::after,
+.section h1::after {
+    background: linear-gradient(to left, transparent, white);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    height: 250px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.quiz {
+    padding: 40px;
+    text-align: center;
+}
+
+/* PRINCIPAIS CAUSAS */
+.card-co2 {
+    background-image: url('../images/Car-Co2.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-industrias {
+    background-image: url('../images/Industrias.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-desmatamento {
+    background-image: url('../images/Desmatamento.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-queimadas {
+    background-image: url('../images/Queimadas.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* CONSEQUÊNCIAS */
+.card-derretimento {
+    background-image: url('../images/Derretimento.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-nivel-mar {
+    background-image: url('../images/NivelMar.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-eventos-climaticos {
+    background-image: url('../images/EventosClimaticos.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-biodiversidade {
+    background-image: url('../images/Biodiversidade.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* O QUE PODEMOS FAZER */
+.card-energia-renovavel {
+
+    background-image: url('../images/EnergiaRenovavel.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-transporte-sustentavel {
+    background-image: url('../images/TransporteSustentavel.jpg');
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.card-preservar-florestas {
+    background-image: url('../images/PreservarFlorestas.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-reduzir-desperdicio {
+    background-image: url('../images/ReduzirDesperdicio.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Estilização do Quiz para a mesma página */
+.quiz-wrapper {
+    background: #161b22; /* Mesma cor de fundo dos cards se preferir, ou um pouco mais clara */
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #30363d;
+    text-align: left;
+}
+
+#question {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    display: block; /* Remove o flex do h2 global para a pergunta do quiz */
+    width: 100%;
+}
+
+/*  CSS DO QUIZ  */
+
+.answer {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 15px;
+    background: #21262d;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.answer:hover {
+    background: #30363d;
+    transform: translateX(10px);
+}
+
+
+.selected {
+    border: 2px solid #1e3a8a;
+    background: #1e3a8a33;
+}
+
+.correct { background: #238636 !important; border-color: #2ea043; }
+.wrong { background: #da3633 !important; border-color: #f85149; }
+
+.quiz-controls {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.quiz-controls button {
+    margin: 0;
+    flex: 1;
+}
