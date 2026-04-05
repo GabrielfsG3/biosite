@@ -17,10 +17,9 @@ a:hover {
     color: #ff5a1f;
 }
 
-
 .hero {
     height: 90vh;
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.9)),
         url('../images/banner.png');
     background-position: center;
     background-size: cover;
@@ -77,8 +76,10 @@ button:hover {
     width: 80%;
     height: 200px;
     border-radius: 15px;
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
-        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8)),
+        url('../images/banner.png');
+    background-size: cover;
+    background-position: center;
     display: flex;
     align-items: center;
     padding: 20px;
@@ -121,6 +122,7 @@ button:hover {
     gap: 20px;
 }
 
+
 .card {
     height: 250px;
     border-radius: 15px;
@@ -130,6 +132,7 @@ button:hover {
     overflow: hidden;
     cursor: pointer;
     transition: 0.3s;
+
 }
 
 .card-overlay {
@@ -212,7 +215,7 @@ button:hover {
     background-image: url('../images/TransporteSustentavel.jpg');
     background-size: cover;
     background-position: center;
-    
+
 }
 
 .card-preservar-florestas {
@@ -227,9 +230,11 @@ button:hover {
     background-position: center;
 }
 
+
 /* Estilização do Quiz para a mesma página */
 .quiz-wrapper {
-    background: #161b22; /* Mesma cor de fundo dos cards se preferir, ou um pouco mais clara */
+    background: #161b22;
+    /* Mesma cor de fundo dos cards se preferir, ou um pouco mais clara */
     max-width: 600px;
     margin: 20px auto;
     padding: 30px;
@@ -241,7 +246,8 @@ button:hover {
 #question {
     font-size: 1.4rem;
     margin-bottom: 20px;
-    display: block; /* Remove o flex do h2 global para a pergunta do quiz */
+    display: block;
+    /* Remove o flex do h2 global para a pergunta do quiz */
     width: 100%;
 }
 
@@ -272,8 +278,15 @@ button:hover {
     background: #1e3a8a33;
 }
 
-.correct { background: #238636 !important; border-color: #2ea043; }
-.wrong { background: #da3633 !important; border-color: #f85149; }
+.correct {
+    background: #238636 !important;
+    border-color: #2ea043;
+}
+
+.wrong {
+    background: #da3633 !important;
+    border-color: #f85149;
+}
 
 .quiz-controls {
     margin-top: 20px;
@@ -286,4 +299,108 @@ button:hover {
 .quiz-controls button {
     margin: 0;
     flex: 1;
+}
+
+
+/* SAIBA MAIS CO2 */
+
+/* Layout para seção com conteúdo lado a lado */
+.section-content {
+    text-align: left;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-content h1 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.content-wrapper+div,
+.content-wrapper+p,
+.content-wrapper~div,
+.content-wrapper~p {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: justify;
+}
+
+.content-left {
+    flex: 1;
+    min-width: 0;
+}
+
+.content-right {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-left p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.section-content>div:not(.content-wrapper) p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .content-wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .content-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .content-left p {
+        text-align: left;
+    }
+
+    .content-wrapper+div,
+    .content-wrapper+p,
+    .content-wrapper~div,
+    .content-wrapper~p {
+        text-align: left;
+    }
+
+}
+
+.lista_dados {
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 60vh;
+    }
+
+    .overlay h1 {
+        font-size: 2rem;
+    }
+
+    .overlay p {
+        font-size: 1rem;
+    }
+
 }
