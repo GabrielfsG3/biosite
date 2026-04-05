@@ -17,10 +17,9 @@ a:hover {
     color: #ff5a1f;
 }
 
-
 .hero {
     height: 90vh;
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.9)),
         url('../images/banner.png');
     background-position: center;
     background-size: cover;
@@ -77,8 +76,10 @@ button:hover {
     width: 80%;
     height: 200px;
     border-radius: 15px;
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
-        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8)),
+        url('../images/banner.png');
+    background-size: cover;
+    background-position: center;
     display: flex;
     align-items: center;
     padding: 20px;
@@ -121,6 +122,7 @@ button:hover {
     gap: 20px;
 }
 
+
 .card {
     height: 250px;
     border-radius: 15px;
@@ -130,6 +132,7 @@ button:hover {
     overflow: hidden;
     cursor: pointer;
     transition: 0.3s;
+
 }
 
 .card-overlay {
@@ -212,7 +215,7 @@ button:hover {
     background-image: url('../images/TransporteSustentavel.jpg');
     background-size: cover;
     background-position: center;
-    
+
 }
 
 .card-preservar-florestas {
@@ -226,6 +229,7 @@ button:hover {
     background-size: cover;
     background-position: center;
 }
+
 
 /* Estilização do Quiz para a mesma página */
 .quiz-wrapper {
@@ -375,4 +379,18 @@ button:hover {
     list-style-type: disc;
     margin-left: 20px;
     margin-top: 10px;
+=======
+@media (max-width: 768px) {
+    .hero {
+        height: 60vh;
+    }
+
+    .overlay h1 {
+        font-size: 2rem;
+    }
+
+    .overlay p {
+        font-size: 1rem;
+    }
+
 }
