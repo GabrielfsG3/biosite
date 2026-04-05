@@ -77,15 +77,14 @@ button:hover {
     width: 80%;
     height: 200px;
     border-radius: 15px;
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8)),
-        url('../images/banner.png');
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.8)),
+        url('../images/302e406b5c4493c57a9c530c5e51178e.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: center;
     padding: 20px;
 }
-
 
 .section {
     padding: 40px;
@@ -124,6 +123,8 @@ button:hover {
 }
 
 
+
+
 .card {
     height: 250px;
     border-radius: 15px;
@@ -135,6 +136,8 @@ button:hover {
     transition: 0.3s;
 
 }
+
+
 
 .card-overlay {
     position: absolute;
@@ -231,16 +234,15 @@ button:hover {
     background-position: center;
 }
 
-@media (max-width: 768px) {
-    .hero {
-        height: 60vh;
+@media (max-width: 820px) {
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .overlay h1 {
-        font-size: 2rem;
+    .card {
+        height: 170px;
+        font-size: 12px;
     }
 
-    .overlay p {
-        font-size: 1rem;
-    }
 }
