@@ -6,6 +6,7 @@ const questions = [
         correct: "Queima de combustíveis fósseis"
     },
     {
+
         question: "Como as indústrias mais contribuem para o aquecimento global?",
         answers: ["Plantando árvores", "Lançando gases estufa", "Economizando água", "Usando luz solar"],
         correct: "Lançando gases estufa"
@@ -64,6 +65,12 @@ const questions = [
         answers: ["Gera mais lixo", "Economiza recursos naturais e energia", "Aumenta o consumo", "Gasta mais dinheiro"],
         correct: "Economiza recursos naturais e energia"
     }
+        question: "O derretimento das calotas polares causa o quê?",
+        answers: ["Aumento do mar", "Mais terra firme", "Menos chuvas", "Resfriamento global"],
+        correct: "Aumento do mar"
+    }
+    // Adicione quantas quiser aqui...
+
 ];
 
 let current = 0;

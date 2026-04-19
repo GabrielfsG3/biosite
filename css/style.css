@@ -233,7 +233,8 @@ button:hover {
 
 /* Estilização do Quiz para a mesma página */
 .quiz-wrapper {
-    background: #161b22; /* Mesma cor de fundo dos cards se preferir, ou um pouco mais clara */
+    background: #161b22;
+    /* Mesma cor de fundo dos cards se preferir, ou um pouco mais clara */
     max-width: 600px;
     margin: 20px auto;
     padding: 30px;
@@ -245,7 +246,8 @@ button:hover {
 #question {
     font-size: 1.4rem;
     margin-bottom: 20px;
-    display: block; /* Remove o flex do h2 global para a pergunta do quiz */
+    display: block;
+    /* Remove o flex do h2 global para a pergunta do quiz */
     width: 100%;
 }
 
@@ -276,8 +278,15 @@ button:hover {
     background: #1e3a8a33;
 }
 
-.correct { background: #238636 !important; border-color: #2ea043; }
-.wrong { background: #da3633 !important; border-color: #f85149; }
+.correct {
+    background: #238636 !important;
+    border-color: #2ea043;
+}
+
+.wrong {
+    background: #da3633 !important;
+    border-color: #f85149;
+}
 
 .quiz-controls {
     margin-top: 20px;
@@ -318,10 +327,10 @@ button:hover {
     max-width: 1200px;
 }
 
-.content-wrapper + div,
-.content-wrapper + p,
-.content-wrapper ~ div,
-.content-wrapper ~ p {
+.content-wrapper+div,
+.content-wrapper+p,
+.content-wrapper~div,
+.content-wrapper~p {
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
@@ -346,7 +355,7 @@ button:hover {
     text-align: justify;
 }
 
-.section-content > div:not(.content-wrapper) p {
+.section-content>div:not(.content-wrapper) p {
     margin-bottom: 20px;
     line-height: 1.6;
 }
@@ -356,30 +365,31 @@ button:hover {
         flex-direction: column;
         gap: 20px;
     }
-    
+
     .content-right {
         width: 100%;
         justify-content: center;
     }
-    
+
     .content-left p {
         text-align: left;
     }
-    
-    .content-wrapper + div,
-    .content-wrapper + p,
-    .content-wrapper ~ div,
-    .content-wrapper ~ p {
+
+    .content-wrapper+div,
+    .content-wrapper+p,
+    .content-wrapper~div,
+    .content-wrapper~p {
         text-align: left;
     }
-    
+
 }
 
 .lista_dados {
     list-style-type: disc;
     margin-left: 20px;
     margin-top: 10px;
-=======
+}
+
 @media (max-width: 768px) {
     .hero {
         height: 60vh;
