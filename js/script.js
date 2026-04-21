@@ -64,7 +64,8 @@ const questions = [
         question: "A regra de 'Reduzir o Desperdício' ajuda o planeta pois:",
         answers: ["Gera mais lixo", "Economiza recursos naturais e energia", "Aumenta o consumo", "Gasta mais dinheiro"],
         correct: "Economiza recursos naturais e energia"
-    }
+    },
+    {
         question: "O derretimento das calotas polares causa o quê?",
         answers: ["Aumento do mar", "Mais terra firme", "Menos chuvas", "Resfriamento global"],
         correct: "Aumento do mar"
@@ -138,3 +139,4 @@ function restartQuiz() {
 
 // Inicia o quiz ao carregar
 showQuestion();
+
