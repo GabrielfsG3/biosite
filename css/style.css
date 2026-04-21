@@ -7,14 +7,20 @@
     color: white;
 }
 
+:root {
+    --primary-color: #ff5a1f;
+    --segundary-color: #1e3a8a;
+
+}
+
 body {
-    background: #0d1117;
+    background-color: #0d1117;
 }
 
 a:hover {
     transition: 0.2s ease-in-out;
     transform: scale(1.1);
-    color: #ff5a1f;
+    color: var(--primary-color);
 }
 
 .hero {
@@ -52,19 +58,18 @@ button {
 }
 
 .btn-orange {
-    background: #ff5a1f;
+    background: var(--primary-color);
     color: white;
 }
 
 .btn-blue {
-    background: #1e3a8a;
+    background: var(--segundary-color);
     color: white;
 }
 
 button:hover {
     transform: scale(1.1);
 }
-
 
 .info {
     padding: 40px;
@@ -84,7 +89,6 @@ button:hover {
     align-items: center;
     padding: 20px;
 }
-
 
 .section {
     padding: 40px;
@@ -121,7 +125,6 @@ button:hover {
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
 }
-
 
 .card {
     height: 250px;
@@ -230,11 +233,36 @@ button:hover {
     background-position: center;
 }
 
+/*Estilização da fonte de pesquisa */
+.fonte {
+    font-size: 0.9rem;
+    margin-top: 20px;
+    text-align: center;
+}
 
+.fonte_link {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.section-content>.back-link {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    
+    
+}
+
+/* Estilização da imagem das pages */
+.content-image {
+    width: 400px;
+    height: 300px;
+}
+
+/*  CSS DO QUIZ  */
 /* Estilização do Quiz para a mesma página */
 .quiz-wrapper {
     background: #161b22;
-    /* Mesma cor de fundo dos cards se preferir, ou um pouco mais clara */
     max-width: 600px;
     margin: 20px auto;
     padding: 30px;
@@ -243,15 +271,13 @@ button:hover {
     text-align: left;
 }
 
+/* Remove o flex do h2 global para a pergunta do quiz */
 #question {
     font-size: 1.4rem;
     margin-bottom: 20px;
     display: block;
-    /* Remove o flex do h2 global para a pergunta do quiz */
     width: 100%;
 }
-
-/*  CSS DO QUIZ  */
 
 .answer {
     display: block;
@@ -271,7 +297,6 @@ button:hover {
     background: #30363d;
     transform: translateX(10px);
 }
-
 
 .selected {
     border: 2px solid #1e3a8a;
@@ -295,14 +320,10 @@ button:hover {
     gap: 10px;
 }
 
-
 .quiz-controls button {
     margin: 0;
     flex: 1;
 }
-
-
-/* SAIBA MAIS CO2 */
 
 /* Layout para seção com conteúdo lado a lado */
 .section-content {
@@ -337,7 +358,7 @@ button:hover {
     text-align: justify;
 }
 
-.content-left {
+.content-left{
     flex: 1;
     min-width: 0;
 }
