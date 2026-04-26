@@ -159,59 +159,49 @@ button:hover {
 /* PRINCIPAIS CAUSAS */
 .card-co2 {
     background-image: url('../images/Car-Co2.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 .card-industrias {
     background-image: url('../images/Industrias.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 .card-desmatamento {
     background-image: url('../images/Desmatamento.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 .card-queimadas {
     background-image: url('../images/Queimadas.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 /* CONSEQUÊNCIAS */
 .card-derretimento {
     background-image: url('../images/Derretimento.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 .card-nivel-mar {
     background-image: url('../images/NivelMar.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 .card-eventos-climaticos {
     background-image: url('../images/EventosClimaticos.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 .card-biodiversidade {
     background-image: url('../images/Biodiversidade.png');
-    background-size: cover;
-    background-position: center;
+
 }
 
 /* O QUE PODEMOS FAZER */
 .card-energia-renovavel {
 
     background-image: url('../images/EnergiaRenovavel.png');
-    background-size: cover;
-    background-position: center;
 }
 
 .card-transporte-sustentavel {
@@ -223,14 +213,10 @@ button:hover {
 
 .card-preservar-florestas {
     background-image: url('../images/PreservarFlorestas.jpg');
-    background-size: cover;
-    background-position: center;
 }
 
 .card-reduzir-desperdicio {
     background-image: url('../images/ReduzirDesperdicio.webp');
-    background-size: cover;
-    background-position: center;
 }
 
 /*Estilização da fonte de pesquisa */
