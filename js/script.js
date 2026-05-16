@@ -82,7 +82,7 @@ function showQuestion() {
     selected = null; // Reseta a seleção para a nova pergunta
     const q = questions[current];
     document.getElementById("question").innerText = q.question;
-    
+
     const answersDiv = document.getElementById("answers");
     answersDiv.innerHTML = "";
 
@@ -90,17 +90,17 @@ function showQuestion() {
         const btn = document.createElement("button");
         btn.innerText = answer;
         btn.className = "answer";
-        
+
         btn.onclick = () => {
             if (selected) return; // Impede mudar a resposta depois de clicar
             selected = answer;
-            
+
             const btns = document.querySelectorAll('.answer');
             btns.forEach(b => {
                 // Mostra o que é certo e o que o usuário errou
-                if(b.innerText === q.correct) b.classList.add('correct');
-                if(b.innerText === selected && selected !== q.correct) b.classList.add('wrong');
-                if(b.innerText === selected) b.classList.add('selected');
+                if (b.innerText === q.correct) b.classList.add('correct');
+                if (b.innerText === selected && selected !== q.correct) b.classList.add('wrong');
+                if (b.innerText === selected) b.classList.add('selected');
             });
 
             if (selected === q.correct) score++;

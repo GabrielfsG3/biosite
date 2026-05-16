@@ -9,14 +9,25 @@
 </head>
 
 <body>
+    <nav class="navbar">
+
+        <div class="nav-links">
+            <a href="#causes">Causas</a>
+            <a href="#consequences">Consequências</a>
+            <a href="#solutions">Soluções</a>
+
+        </div>
+        <button class="btn-theme" id="theme-toggle">🌙</button>
+    </nav>
 
     <header class="hero">
+
         <div class="overlay">
             <h1>O planeta está aquecendo.</h1>
             <p>E isso já começou.</p>
             <div class="buttons">
-                <a href="#causes"><button class="btn-orange">Entender o problema</button></a>
-                <a href="#quiz"><button class="btn-blue">Fazer Quiz</button></a>
+                <a href="#causes"><button class="btn-orange btn">Entender o problema</button></a>
+                <a href="#quiz"><button class="btn-blue btn">Fazer Quiz</button></a>
             </div>
         </div>
     </header>
@@ -70,7 +81,7 @@
     </section>
 
     <!-- CONSEQUÊNCIAS  -->
-    <section class="section">
+    <section class="section" id="consequences">
         <h2>Consequências</h2>
         <div class="grid">
 
@@ -105,7 +116,7 @@
     </section>
 
     <!-- O QUE PODEMOS FAZER? -->
-    <section class="section">
+    <section class="section" id="solutions">
         <h2>O que podemos fazer?</h2>
 
         <div class="grid">
@@ -142,20 +153,20 @@
 
     <!-- QUIZ-->
     <section class="section" id="quiz">
-    <h2>Teste seus Conhecimentos</h2>
-    
-    <div class="quiz-wrapper">
-        <h3 id="question">Clique em iniciar para começar!</h3>
-        <div id="answers"></div>
-        
-        <div class="quiz-controls">
-            <button class="btn-blue" onclick="nextQuestion()">Próxima</button>
-            <button class="btn-orange" onclick="restartQuiz()">Reiniciar</button>
-        </div>
-    </div>
-</section>
+        <h2>Teste seus Conhecimentos</h2>
 
-<script src="js/script.js"></script>
+        <div class="quiz-wrapper">
+            <h3 id="question">Clique em iniciar para começar!</h3>
+            <div id="answers"></div>
+
+            <div class="quiz-controls">
+                <button class="btn-blue btn" onclick="nextQuestion()">Próxima</button>
+                <button class="btn-orange btn" onclick="restartQuiz()">Reiniciar</button>
+            </div>
+        </div>
+    </section>
+    <script src="js/theme.js"></script>
+    <script src="js/script.js"></script>
 
 </body>
 

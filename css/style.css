@@ -4,23 +4,124 @@
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
     text-decoration: none;
-    color: white;
+
 }
 
 :root {
     --primary-color: #ff5a1f;
-    --segundary-color: #1e3a8a;
+    --secondary-color: #1e3a8a;
 
+    /*Tema Dark*/
+    --bg: #0d1117;
+    --surface: #161b22;
+    --secondary-hover: #21262d;
+
+    --text: #ffffff;
+    --text-secondary: #c9d1d9;
+
+    --border: #30363d;
+
+    --overlay-dark: rgba(0, 0, 0, 0.8);
+    --overlay-light: rgba(0, 0, 0, 0.4);
+}
+
+.light {
+    --bg: #f5f5f7;
+    --surface: rgba(255, 255, 255, 0.7);
+    --surface-hover: rgba(255, 255, 255, 0.9);
+
+    --text: #1d1d1f;
+    --text-secondary: #4b5563;
+
+    --border: rgba(0, 0, 0, 0.08);
+
+    --overlay-dark: rgba(255, 255, 255, 0.2);
+    --overlay-light: rgba(255, 255, 255, 0.05);
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    background-color: #0d1117;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 a:hover {
     transition: 0.2s ease-in-out;
     transform: scale(1.1);
     color: var(--primary-color);
+}
+.navbar {
+    position: fixed;
+
+    top: 15px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 90%;
+    max-width: 1200px;
+
+    padding: 14px 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid var(--border);
+
+    z-index: 1000;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        width: 95%;
+
+        padding: 12px 16px;
+
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+    .nav-links {
+        gap: 10px;
+
+        font-size: 0.8rem;
+    }
+
+    .btn-theme {
+        width: 38px;
+        height: 38px;
+
+        font-size: 0.9rem;
+    }
+
 }
 
 .hero {
@@ -33,6 +134,8 @@ a:hover {
     justify-content: center;
     align-items: center;
     text-align: center;
+
+    padding-top: 80px;
 }
 
 .overlay h1 {
@@ -44,11 +147,51 @@ a:hover {
     font-size: 1.2rem;
 }
 
+@media (max-width: 768px) {
+
+    .overlay h1 {
+        font-size: 2.2rem;
+
+        line-height: 1.1;
+    }
+
+    .overlay p {
+        font-size: 1rem;
+
+        padding: 0 10px;
+    }
+
+}
+
 .buttons {
+
     margin-top: 20px;
 }
 
-button {
+.btn-theme {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1rem;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    color: var(--text);
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.btn {
     padding: 12px 25px;
     border: none;
     border-radius: 6px;
@@ -63,12 +206,29 @@ button {
 }
 
 .btn-blue {
-    background: var(--segundary-color);
+    background: var(--secondary-color);
     color: white;
 }
 
-button:hover {
+.btn:hover {
     transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+
+    .buttons {
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
 }
 
 .info {
@@ -82,7 +242,7 @@ button:hover {
     height: 200px;
     border-radius: 15px;
     background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8)),
-        url('../images/banner.png');
+        url('../images/show.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -90,9 +250,55 @@ button:hover {
     padding: 20px;
 }
 
+@media (max-width: 768px) {
+
+    .info-card {
+        width: 95%;
+        min-height: 250px;
+        padding: 25px;
+
+        align-items: flex-start;
+        background-position: center;
+        border-radius: 20px;
+    }
+
+    .info-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .info-text h2 {
+        font-size: 0.9rem;
+        line-height: 1.1;
+        margin-bottom: 20px;
+
+
+    }
+
+    .info-text p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+}
+
+/*ajuste tema modo claro */
+.info-text,
+.overlay,
+.card-overlay,
+.card-overlay>span>a {
+    color: white;
+
+}
+
+.card-overlay>span>a:hover {
+    color: var(--primary-color);
+}
+
 .section {
     padding: 40px;
     text-align: center;
+    scroll-margin-top: 120px;  
 }
 
 .section h2,
@@ -112,12 +318,12 @@ button:hover {
     content: "";
     height: 2px;
     width: 150px;
-    background: linear-gradient(to right, transparent, white);
+    background: linear-gradient(to right, transparent, var(--text));
 }
 
 .section h2::after,
 .section h1::after {
-    background: linear-gradient(to left, transparent, white);
+    background: linear-gradient(to left, transparent, var(--text));
 }
 
 .grid {
@@ -135,7 +341,15 @@ button:hover {
     overflow: hidden;
     cursor: pointer;
     transition: 0.3s;
+}
 
+.light .card {
+    border: 1px solid var(--border);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.8);
 }
 
 .card-overlay {
@@ -143,7 +357,7 @@ button:hover {
     bottom: 0;
     width: 100%;
     padding: 15px;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+    background: linear-gradient(transparent, var(--overlay-dark));
 }
 
 .card:hover {
@@ -235,25 +449,25 @@ button:hover {
     display: flex;
     justify-content: flex-start;
     width: 100%;
-    
-    
+
 }
 
 /* Estilização da imagem das pages */
 .content-image {
-    width: 400px;
-    height: 300px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
 }
 
 /*  CSS DO QUIZ  */
 /* Estilização do Quiz para a mesma página */
 .quiz-wrapper {
-    background: #161b22;
+    background: var(--surface);
     max-width: 600px;
     margin: 20px auto;
     padding: 30px;
     border-radius: 15px;
-    border: 1px solid #30363d;
+    border: 1px solid var(--border);
     text-align: left;
 }
 
@@ -344,7 +558,7 @@ button:hover {
     text-align: justify;
 }
 
-.content-left{
+.content-left {
     flex: 1;
     min-width: 0;
 }
