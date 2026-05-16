@@ -9,153 +9,180 @@
 </head>
 
 <body>
+    <nav class="navbar">
+
+        <div class="nav-links">
+            <a href="#causes">Causas</a>
+            <a href="#consequences">Consequências</a>
+            <a href="#solutions">Soluções</a>
+
+        </div>
+        <button class="btn-theme" id="theme-toggle">🌙</button>
+    </nav>
 
     <header class="hero">
+
         <div class="overlay">
             <h1>O planeta está aquecendo.</h1>
             <p>E isso já começou.</p>
             <div class="buttons">
-                <a href="#causes"><button class="btn-orange">Entender o problema</button></a>
-                <a href="#quiz"><button class="btn-blue">Fazer Quiz</button></a>
+                <a href="#causes"><button class="btn-orange btn">Entender o problema</button></a>
+                <a href="#quiz"><button class="btn-blue btn">Fazer Quiz</button></a>
             </div>
         </div>
     </header>
 
-    <section class="info">
-        <div class="info-card">
-            <div class="info-text">
-                <h2>O que é Aquecimento Global?</h2>
-                <p>
-                    O aquecimento global é o aumento da temperatura média da Terra
-                    devido ao acúmulo de gases de efeito estufa.
-                </p>
-            </div>
-        </div>
-    </section>
+   <!--CAUSAS-->
+<section class="section" id="causes">
+    <h2>Principais Causas</h2>
 
-    <!--CAUSAS-->
-    <section class="section" id="causes">
-        <h2>Principais Causas</h2>
-        <div class="grid">
+    <div class="grid">
 
-            <div class="card card-co2">
-                <div class="card-overlay">
-                    <h3>Emissões de CO₂</h3>
-                    <span><a href="./pages/PrincipaisCausas/EmissaoCo.html">Saiba mais +</a></span>
-                </div>
+        <a href="./pages/PrincipaisCausas/EmissaoCo.html"
+           class="card card-co2">
+
+            <div class="card-overlay">
+                <h3>Emissões de CO₂</h3>
+                <p class="more">Saiba mais +</p>
             </div>
 
-            <div class="card card-industrias">
-                <div class="card-overlay">
-                    <h3>Indústrias</h3>
-                    <span><a href="./pages/PrincipaisCausas/Industrias.html">Saiba mais +</a></span>
-                </div>
+        </a>
+
+        <a href="./pages/PrincipaisCausas/Industrias.html"
+           class="card card-industrias">
+
+            <div class="card-overlay">
+                <h3>Indústrias</h3>
+                <p class="more">Saiba mais +</p>
             </div>
 
-            <div class="card card-desmatamento">
-                <div class="card-overlay">
-                    <h3>Desmatamento</h3>
-                    <span><a href="./pages/PrincipaisCausas/Desmatamento.html">Saiba mais +</a></span>
-                </div>
+        </a>
+
+        <a href="./pages/PrincipaisCausas/Desmatamento.html"
+           class="card card-desmatamento">
+
+            <div class="card-overlay">
+                <h3>Desmatamento</h3>
+                <p class="more">Saiba mais +</p>
             </div>
 
-            <div class="card card-queimadas">
-                <div class="card-overlay">
-                    <h3>Queimadas</h3>
-                    <span><a href="./pages/PrincipaisCausas/Queimadas.html">Saiba mais +</a></span>
-                </div>
+        </a>
+
+        <a href="./pages/PrincipaisCausas/Queimadas.html"
+           class="card card-queimadas">
+
+            <div class="card-overlay">
+                <h3>Queimadas</h3>
+                <p class="more">Saiba mais +</p>
             </div>
 
-        </div>
-    </section>
+        </a>
 
-    <!-- CONSEQUÊNCIAS  -->
-    <section class="section">
-        <h2>Consequências</h2>
-        <div class="grid">
-
-            <div class="card card-derretimento">
-                <div class="card-overlay">
-                    <h3>Derretimento das Calotas Polares</h3>
-                    <span><a href="./pages/Consequencias/DerretimentoCalotas.html">Saiba mais +</a></span>
-                </div>
-            </div>
-
-            <div class="card card-nivel-mar">
-                <div class="card-overlay">
-                    <h3>Aumento do Nível do Mar</h3>
-                    <span><a href="./pages/Consequencias/AumentoNivelMar.html">Saiba mais +</a></span>
-                </div>
-            </div>
-
-            <div class="card card-eventos-climaticos">
-                <div class="card-overlay">
-                    <h3>Eventos Climáticos Extremos</h3>
-                    <span><a href="./pages/Consequencias/EventosClimaticos.html">Saiba mais +</a></span>
-                </div>
-            </div>
-
-            <div class="card card-biodiversidade">
-                <div class="card-overlay">
-                    <h3>Perda de Biodiversidade</h3>
-                    <span><a href="./pages/Consequencias/PerdaBiodiversidade.html">Saiba mais +</a></span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- O QUE PODEMOS FAZER? -->
-    <section class="section">
-        <h2>O que podemos fazer?</h2>
-
-        <div class="grid">
-            <div class="card card-energia-renovavel">
-                <div class="card-overlay">
-                    <h3>Energia Renovável</h3>
-                    <span><a href="./pages/OquePodemosFazer/EnergiaRenovavel.html">Saiba mais +</a></span>
-                </div>
-            </div>
-
-            <div class="card card-transporte-sustentavel">
-                <div class="card-overlay">
-                    <h3>Transporte Sustentável</h3>
-                    <span><a href="./pages/OquePodemosFazer/TransporteSustentavel.html">Saiba mais +</a></span>
-                </div>
-            </div>
-
-            <div class="card card-preservar-florestas">
-                <div class="card-overlay">
-                    <h3>Preservar as Florestas</h3>
-                    <span><a href="./pages/OquePodemosFazer/PreservarFlorestas.html">Saiba mais +</a></span>
-                </div>
-            </div>
-
-            <div class="card card-reduzir-desperdicio">
-                <div class="card-overlay">
-                    <h3>Reduzir o Desperdício</h3>
-                    <span><a href="./pages/OquePodemosFazer/ReduzirDesperdicio.html">Saiba mais +</a></span>
-                </div>
-            </div>
-        </div>
-
-    </section>
-
-    <!-- QUIZ-->
-    <section class="section" id="quiz">
-    <h2>Teste seus Conhecimentos</h2>
-    
-    <div class="quiz-wrapper">
-        <h3 id="question">Clique em iniciar para começar!</h3>
-        <div id="answers"></div>
-        
-        <div class="quiz-controls">
-            <button class="btn-blue" onclick="nextQuestion()">Próxima</button>
-            <button class="btn-orange" onclick="restartQuiz()">Reiniciar</button>
-        </div>
     </div>
 </section>
 
-<script src="js/script.js"></script>
+<!-- CONSEQUÊNCIAS -->
+<section class="section" id="consequences">
+
+    <h2>Consequências</h2>
+
+    <div class="grid">
+
+        <a href="./pages/Consequencias/DerretimentoCalotas.html"
+           class="card card-derretimento">
+
+            <div class="card-overlay">
+                <h3>Derretimento das Calotas Polares</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+        <a href="./pages/Consequencias/AumentoNivelMar.html"
+           class="card card-nivel-mar">
+
+            <div class="card-overlay">
+                <h3>Aumento do Nível do Mar</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+        <a href="./pages/Consequencias/EventosClimaticos.html"
+           class="card card-eventos-climaticos">
+
+            <div class="card-overlay">
+                <h3>Eventos Climáticos Extremos</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+        <a href="./pages/Consequencias/PerdaBiodiversidade.html"
+           class="card card-biodiversidade">
+
+            <div class="card-overlay">
+                <h3>Perda de Biodiversidade</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+    </div>
+</section>
+
+<!-- O QUE PODEMOS FAZER -->
+<section class="section" id="solutions">
+
+    <h2>O que podemos fazer?</h2>
+
+    <div class="grid">
+
+        <a href="./pages/OquePodemosFazer/EnergiaRenovavel.html"
+           class="card card-energia-renovavel">
+
+            <div class="card-overlay">
+                <h3>Energia Renovável</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+        <a href="./pages/OquePodemosFazer/TransporteSustentavel.html"
+           class="card card-transporte-sustentavel">
+
+            <div class="card-overlay">
+                <h3>Transporte Sustentável</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+        <a href="./pages/OquePodemosFazer/PreservarFlorestas.html"
+           class="card card-preservar-florestas">
+
+            <div class="card-overlay">
+                <h3>Preservar as Florestas</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+        <a href="./pages/OquePodemosFazer/ReduzirDesperdicio.html"
+           class="card card-reduzir-desperdicio">
+
+            <div class="card-overlay">
+                <h3>Reduzir o Desperdício</h3>
+                <p class="more">Saiba mais +</p>
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+    <script src="js/theme.js"></script>
+    <script src="js/script.js"></script>
 
 </body>
 
